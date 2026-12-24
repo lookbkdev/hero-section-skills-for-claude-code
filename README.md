@@ -126,7 +126,7 @@ These are heroes with one strong idea each, not general animation libraries. If 
 
 ## More from Lookbk
 
-These seven come from [Lookbk](https://lookbk.dev/?utm_source=github&utm_medium=repo&utm_campaign=hero-skills-readme), which makes free and paid agent skills for website heroes, launch videos and slide decks. More of our free skills are in [lookbk-skills](https://github.com/lookbkdev/lookbk-skills); for the rest of the page, see [landing-page-skills-for-claude-code](https://github.com/lookbkdev/landing-page-skills-for-claude-code).
+These seven come from [Lookbk](https://lookbk.dev/?utm_source=github&utm_medium=repo&utm_campaign=hero-skills-readme), which makes free and paid agent skills for website heroes, launch videos and slide decks. More of our free skills are in [lookbk-skills](https://github.com/lookbkdev/lookbk-skills); for the rest of the page, see [landing-page-skills-for-claude-code](https://github.com/lookbkdev/landing-page-skills-for-claude-code); for a launch video, see [launch-video-skill-for-claude-code](https://github.com/lookbkdev/launch-video-skill-for-claude-code).
 
 ## License
 
