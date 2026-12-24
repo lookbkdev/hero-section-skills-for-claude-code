@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "hero-section-skills",
+  "description": "Seven Claude Code skills for animated website hero sections, from Lookbk (lookbk.dev).",
+  "owner": {
+    "name": "Lookbk",
+    "email": "support@lookbk.dev",
+    "url": "https://lookbk.dev"
+  },
+  "plugins": [
+    {
+      "name": "hero-section-skills",
+      "source": "./",
+      "description": "Seven Claude Code skills for animated website hero sections, from Lookbk (lookbk.dev).",
+      "category": "design",
+      "tags": [
+        "hero-section",
+        "web-animation",
+        "threejs",
+        "webgl",
+        "landing-page"
+      ],
+      "license": "MIT",
+      "homepage": "https://lookbk.dev"
+    }
+  ]
+}
